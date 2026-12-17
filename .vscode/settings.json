@@ -6,8 +6,11 @@
   "github.copilot.enable": {
     "*": false,
     "sql": false,
+    "java": false,
+    "python": false,
     "plaintext": false,
-    "markdown": false
+    "markdown": false,
+    "scminput": false
   },
   "github.copilot.nextEditSuggestions.enabled": false
 }
